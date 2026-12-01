@@ -1,6 +1,16 @@
 # P2FSM
 The Proper Flexible Finite State Machine (P2FSM) for Godot 4.7 and greater
 
+The repository will provide:
+
+        Finite State Machines
+
+        Hierarchical State machines
+
+        Concurrent State Machine
+
+        Stack States(PushDown Automata-> PDA)
+
 # Warning
 All errors are most likely on you
 Sorry but Proper and flexible is just a 
