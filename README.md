@@ -1,4 +1,13 @@
 # P2FSM
 The Proper Flexible Finite State Machine (P2FSM) for Godot 4.7 and greater
 
-Just a warning that the maintainers schedule is limited and is currently developing the base classes by the beginning of Jan 2027.
+# Warning
+All errors are most likely on you
+Sorry but Proper and flexible is just a 
+longer way to say that it’s minimalist with 
+little runtime over head. In C++ we didn’t 
+wrong you, you just shot yourselves in the 
+foot with an AR-15.
+
+will release first version by Dec 3 of 2026
+sorry I made this repo public first
