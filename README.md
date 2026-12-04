@@ -19,5 +19,5 @@ little runtime over head. In C++ we didn’t
 wrong you, you just shot yourselves in the 
 foot with an AR-15.
 
-will release first version by Dec 3 of 2026
+will release first version by Dec 5 of 2026
 sorry I made this repo public first
