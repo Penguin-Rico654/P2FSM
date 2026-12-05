@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://gjng33vfnxm4"]
+
+[ext_resource type="Script" uid="uid://lyac4qctpe5y" path="res://state_manager.gd" id="1_ygwit"]
+[ext_resource type="Script" uid="uid://d2n6q282d13gk" path="res://moving.gd" id="2_ygwit"]
+[ext_resource type="Script" uid="uid://s2811a0dm7jd" path="res://idle.gd" id="3_20mfd"]
+
+[node name="StateMachine" type="Node" unique_id=1780463081]
+script = ExtResource("1_ygwit")
+metadata/_custom_type_script = "uid://1ewchyf0c1e1"
+
+[node name="Moving" type="Node" parent="." unique_id=338986891]
+script = ExtResource("2_ygwit")
+metadata/_custom_type_script = "uid://yxlalbfjhs40"
+
+[node name="Idle" type="Node" parent="." unique_id=1155650870]
+script = ExtResource("3_20mfd")
+metadata/_custom_type_script = "uid://yxlalbfjhs40"
